@@ -731,6 +731,41 @@ def src_innovate_new_albany():
     return out
 
 
+def src_idsa():
+    """IDSA (Industrial Designers Society of America) runs its public events
+    calendar on WordPress + The Events Calendar, same REST API as Innovate New
+    Albany. It's a national org with per-chapter events all over the US (LA,
+    Austin, Boston, etc.) — we do NOT stamp a default city: we hand each
+    event's actual venue city to in_metro() via `loc` and let the central
+    metro filter in merge() drop every chapter event that isn't Columbus-area,
+    so this never leaks e.g. 'IDSA Austin Chapter' onto the calendar. A
+    Columbus/Central Ohio chapter has no events listed as of 2026-11-23, so
+    this currently contributes 0 — that's expected, not a bug."""
+    url = ("https://www.idsa.org/wp-json/tribe/events/v1/events"
+           "?per_page=50&start_date=%s&end_date=%s" % (TODAY.isoformat(), HORIZON.isoformat()))
+    out = []
+    while url:
+        data = json.loads(fetch(url, accept="application/json"))
+        for e in data.get("events", []):
+            try:
+                d = datetime.datetime.fromisoformat(e["start_date"])
+            except (KeyError, ValueError):
+                continue
+            title = html.unescape(e.get("title", "")).strip()
+            v = e.get("venue") if isinstance(e.get("venue"), dict) else {}
+            loc = ", ".join(x for x in [v.get("city", ""), v.get("state", "")] if x)
+            excerpt = re.sub(r"<[^>]+>", " ", html.unescape(e.get("excerpt") or ""))
+            excerpt = re.sub(r"\s+", " ", excerpt).strip()
+            desc = ("IDSA event — %s" % (excerpt or title))[:280]
+            out.append({
+                "date": d.date().isoformat(), "title": title,
+                "type": classify(title, desc), "time": "" if e.get("all_day") else fmt_time(d),
+                "loc": loc, "desc": desc, "url": e.get("url"),
+            })
+        url = data.get("next_rest_url")
+    return out
+
+
 # Nicer, public-facing host names for the calendar UI ("hosted by X"), keyed by
 # SOURCES key. Falls back to the SOURCES label itself when a key isn't listed here.
 HOST_LABELS = {
@@ -751,6 +786,7 @@ HOST_LABELS = {
     "devops": "DevOps Columbus",
     "sparkworks": "SparkWorks Innovation",
     "innovatenewalbany": "Innovate New Albany",
+    "idsa": "IDSA — Industrial Designers Society of America",
 }
 
 SOURCES = {
@@ -774,6 +810,7 @@ SOURCES = {
     "devops":       ("DevOps Columbus (Meetup)", lambda: src_meetup("devops-columbus", local_default="Columbus")),
     "sparkworks":   ("SparkWorks Innovation", src_sparkworks),
     "innovatenewalbany": ("Innovate New Albany", src_innovate_new_albany),
+    "idsa":         ("IDSA", src_idsa),
 }
 
 
