@@ -911,6 +911,18 @@
     "_added": "2026-11-07"
   },
   {
+    "date": "2026-12-01",
+    "title": "Columbus  ProgressBook -Help Session",
+    "type": "work",
+    "time": "See event page",
+    "loc": "META Solutions - Columbus Columbus",
+    "desc": "Bring your Student Information related questions to the Columbus lab for training.",
+    "url": "https://www.eventbrite.com/e/columbus-progressbook-help-session-tickets-1993711244000",
+    "host": "Eventbrite",
+    "_source": "scrape",
+    "_added": "2026-11-23"
+  },
+  {
     "date": "2026-12-02",
     "title": "State of AI - Columbus",
     "type": "net",
@@ -983,6 +995,30 @@
     "_added": "2026-10-12"
   },
   {
+    "date": "2026-12-10",
+    "title": "Full S.T.A.C.K. Happy Hour - Fado (Dublin - Bridge Park)",
+    "type": "social",
+    "time": "See event page",
+    "loc": "Fado Pub & Kitchen Dublin",
+    "desc": "Meet great people, share ideas, and grow your network with Central Ohio's technology leadership community.",
+    "url": "https://www.eventbrite.com/e/full-stack-happy-hour-fado-dublin-bridge-park-tickets-2004247823192",
+    "host": "Eventbrite",
+    "_source": "scrape",
+    "_added": "2026-11-23"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Ohio Veeam User Group Meetup",
+    "type": "net",
+    "time": "See event page",
+    "loc": "Land-Grant Brewing Company - Kickstarter Room Columbus",
+    "desc": "Join the Ohio Veeam User Group for beers, food, and networking with local tech pros at Land Grant Brewing. Space is limited!",
+    "url": "https://www.eventbrite.com/e/ohio-veeam-user-group-meetup-tickets-2003974161663",
+    "host": "Eventbrite",
+    "_source": "scrape",
+    "_added": "2026-11-23"
+  },
+  {
     "date": "2026-12-11",
     "title": "Everything else gets you chosen: Building a brand beyond a logo",
     "type": "work",
@@ -993,6 +1029,18 @@
     "host": "Innovate New Albany",
     "_source": "scrape",
     "_added": "2026-11-16"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "META-Columbus Cataloging PD",
+    "type": "net",
+    "time": "See event page",
+    "loc": "META Solutions - Columbus Columbus",
+    "desc": "Learn or refresh cataloging skills using WorkFlows and BLUEcloud, with best practices for organizing and maintaining an accurate catalog.",
+    "url": "https://www.eventbrite.com/e/meta-columbus-cataloging-pd-tickets-2002824795879",
+    "host": "Eventbrite",
+    "_source": "scrape",
+    "_added": "2026-11-23"
   },
   {
     "date": "2026-12-12",
@@ -1045,6 +1093,18 @@
   },
   {
     "date": "2026-12-17",
+    "title": "12th Annual Holiday Celebration of Innovation",
+    "type": "social",
+    "time": "6:00 PM",
+    "loc": "7775 Walton Pkwy, Suite 100, New Albany",
+    "desc": "Innovate New Albany Holiday Celebration of Innovation — 12th Annual Holiday Celebration of Innovation",
+    "url": "https://innovatenewalbany.org/new-event/12th-annual-holiday-celebration-of-innovation/",
+    "host": "Innovate New Albany",
+    "_source": "scrape",
+    "_added": "2026-11-23"
+  },
+  {
+    "date": "2026-12-17",
     "title": "NFT AI ART Columbus",
     "type": "net",
     "time": "9:30 AM",
@@ -1068,6 +1128,18 @@
     "_added": "2026-11-07"
   },
   {
+    "date": "2027-01-15",
+    "title": "Is the AI Gadget Hype Sustainable? See What Has Staying Power at CES 2027.",
+    "type": "net",
+    "time": "11:00 AM",
+    "loc": "7775 Walton Pkwy, Suite 100, New Albany",
+    "desc": "Innovate New Albany TIGER Talk — Is the AI Gadget Hype Sustainable? See What Has Staying Power at CES 2027.",
+    "url": "https://innovatenewalbany.org/new-event/is-the-ai-gadget-hype-sustainable-see-what-has-staying-power-at-ces-2027/",
+    "host": "Innovate New Albany",
+    "_source": "scrape",
+    "_added": "2026-11-23"
+  },
+  {
     "date": "2027-01-21",
     "title": "NFT AI ART Columbus",
     "type": "net",
@@ -1078,6 +1150,42 @@
     "host": "TechLife Columbus",
     "_source": "scrape",
     "_added": "2026-10-19"
+  },
+  {
+    "date": "2027-01-21",
+    "title": "Wake up Startup January",
+    "type": "net",
+    "time": "7:30 AM",
+    "loc": "Columbus, OH",
+    "desc": "SparkWorks Innovation — Wake up Startup January",
+    "url": "https://sparkworksinnovation.com/event/wake-up-startup-january-41/",
+    "host": "SparkWorks Innovation",
+    "_source": "scrape",
+    "_added": "2026-11-23"
+  },
+  {
+    "date": "2027-01-30",
+    "title": "Wanna Bot?  how entrepreneurs have build bot teams to run their business.",
+    "type": "work",
+    "time": "9:00 AM",
+    "loc": "Columbus",
+    "desc": "SparkWorks Innovation — Wanna Bot?  how entrepreneurs have build bot teams to run their business.",
+    "url": "https://sparkworksinnovation.com/event/wanna-bot-how-entrepreneurs-have-build-bot-teams-to-run-their-business-48/",
+    "host": "SparkWorks Innovation",
+    "_source": "scrape",
+    "_added": "2026-11-23"
+  },
+  {
+    "date": "2027-02-10",
+    "title": "Columbus, OH Microsoft Teams Users Group Q1 2027",
+    "type": "net",
+    "time": "See event page",
+    "loc": "Veeam Software Columbus",
+    "desc": "Microsoft Teams Users Group is hosting its Q1 2027 event in Columbus!",
+    "url": "https://www.eventbrite.com/e/columbus-oh-microsoft-teams-users-group-q1-2027-tickets-2004373446936",
+    "host": "Eventbrite",
+    "_source": "scrape",
+    "_added": "2026-11-23"
   },
   {
     "date": "2027-02-11",
@@ -1114,5 +1222,17 @@
     "host": "TechLife Columbus",
     "_source": "scrape",
     "_added": "2026-11-16"
+  },
+  {
+    "date": "2027-02-18",
+    "title": "Wake up Startup Febuary",
+    "type": "net",
+    "time": "7:30 AM",
+    "loc": "Columbus, OH",
+    "desc": "SparkWorks Innovation — Wake up Startup Febuary",
+    "url": "https://sparkworksinnovation.com/event/wake-up-startup-febuary-42/",
+    "host": "SparkWorks Innovation",
+    "_source": "scrape",
+    "_added": "2026-11-23"
   }
 ]
