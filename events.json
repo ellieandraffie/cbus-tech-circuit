@@ -1282,5 +1282,17 @@
     "host": "Eventbrite",
     "_source": "scrape",
     "_added": "2026-11-30"
+  },
+  {
+    "date": "2027-03-05",
+    "title": "The Repricing of Innovation",
+    "type": "net",
+    "time": "11:00 AM",
+    "loc": "7775 Walton Pkwy, Suite 100, New Albany",
+    "desc": "Innovate New Albany TIGER Talk — The Repricing of Innovation",
+    "url": "https://innovatenewalbany.org/new-event/the-repricing-of-innovation/",
+    "host": "Innovate New Albany",
+    "_source": "scrape",
+    "_added": "2026-12-07"
   }
 ]
