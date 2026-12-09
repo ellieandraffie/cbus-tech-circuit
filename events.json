@@ -1044,6 +1044,18 @@
   },
   {
     "date": "2026-12-11",
+    "title": "Agile Coaching Circle -- IN-PERSON",
+    "type": "work",
+    "time": "7:30 AM",
+    "loc": "Sweetwaters Coffee & Tea, Dublin",
+    "desc": "Join other experienced and aspiring agile coaches and professionals to: * develop and practice your coaching skills in a peer-to-peer environment * share current successes and challenges in your work environment and get support from each other * learn from each other, build bette",
+    "url": "https://www.meetup.com/techlifecolumbus/events/317740367/",
+    "host": "TechLife Columbus",
+    "_source": "scrape",
+    "_added": "2026-12-09"
+  },
+  {
+    "date": "2026-12-11",
     "title": "Everything else gets you chosen: Building a brand beyond a logo",
     "type": "work",
     "time": "11:00 AM",
@@ -1141,6 +1153,18 @@
   },
   {
     "date": "2026-12-17",
+    "title": "Coworking at Manjul",
+    "type": "net",
+    "time": "9:00 AM",
+    "loc": "230 East 5th Avenue, Columbus",
+    "desc": "Join us and work remotely together with like-minded UX folks. Copying the awesome breakfast spot this month, we will be at [Manjul](https://shortnorth.org/businesses/manjul-coffee/)! Plenty of plugs and others working. I will try to get seats at the back table. I will be there 9-",
+    "url": "https://www.meetup.com/columbus-ixda-group/events/317738478/",
+    "host": "IxDA Columbus",
+    "_source": "scrape",
+    "_added": "2026-12-09"
+  },
+  {
+    "date": "2026-12-17",
     "title": "NFT AI ART Columbus",
     "type": "net",
     "time": "9:30 AM",
@@ -1150,6 +1174,19 @@
     "_source": "scrape",
     "_added": "2026-09-19",
     "host": "TechLife Columbus"
+  },
+  {
+    "date": "2027-01-04",
+    "title": "AI Tinkerers Columbus: Release v0.13.0 — January 4 at Improving",
+    "type": "work",
+    "time": "See event page",
+    "loc": "Private venue Columbus",
+    "desc": "Location shared with confirmed attendees only.",
+    "url": "https://columbus.aitinkerers.org/p/ai-tinkerers-columbus-release-v0-13-0-january-4-at-improving",
+    "free": true,
+    "host": "AI Tinkerers Columbus",
+    "_source": "scrape",
+    "_added": "2026-12-09"
   },
   {
     "date": "2027-01-08",
