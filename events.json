@@ -1117,6 +1117,18 @@
   },
   {
     "date": "2026-12-15",
+    "title": "Give WIT Joy: Holiday Networking & Give-Back Happy Hour",
+    "type": "social",
+    "time": "5:30pm - 7:30pm",
+    "loc": "Columbus",
+    "desc": "getWITit Columbus — Give WIT Joy: Holiday Networking & Give-Back Happy Hour",
+    "url": "https://events.humanitix.com/give-wit-joy-getwitit-columbus",
+    "host": "Columbus WIT",
+    "_source": "scrape",
+    "_added": "2026-12-14"
+  },
+  {
+    "date": "2026-12-15",
     "title": "Lets close out 2026 with a Holiday Gathering!",
     "type": "work",
     "time": "6:00 PM",
@@ -1309,6 +1321,18 @@
     "_added": "2026-11-23"
   },
   {
+    "date": "2027-02-23",
+    "title": "DW Spectrum Enterprise Certification — Columbus OH",
+    "type": "work",
+    "time": "See event page",
+    "loc": "Hampton Inn & Suites Columbus-Downtown Columbus",
+    "desc": "Get DW Spectrum Enterprise certified in two days. Hands-on labs with DW Spectrum (Pro and Enterprise) and MEGApix Ai analytics cameras.",
+    "url": "https://www.eventbrite.com/e/dw-spectrum-enterprise-certification-columbus-oh-tickets-2006078671308",
+    "host": "Eventbrite",
+    "_source": "scrape",
+    "_added": "2026-12-14"
+  },
+  {
     "date": "2027-03-04",
     "title": "Columbus Career Fair & Hiring Event - March 4, 2027",
     "type": "net",
@@ -1331,5 +1355,29 @@
     "host": "Innovate New Albany",
     "_source": "scrape",
     "_added": "2026-12-07"
+  },
+  {
+    "date": "2027-03-18",
+    "title": "NFT AI ART Columbus",
+    "type": "net",
+    "time": "9:30 AM",
+    "loc": "The Point at Otterbein, Westerville",
+    "desc": "NFT's are here to stay folks! This is a group for like minded people interested in understanding, leveraging, using, creating for, profiting from, trading too i suppose, NFT's.. everything around them, complexity, fear and exploits, best practices and more. **PLUS** This group wi",
+    "url": "https://www.meetup.com/techlifecolumbus/events/mmzstsykcfbxb/",
+    "host": "TechLife Columbus",
+    "_source": "scrape",
+    "_added": "2026-12-14"
+  },
+  {
+    "date": "2027-03-18",
+    "title": "Wake up Startup March",
+    "type": "net",
+    "time": "7:30 AM",
+    "loc": "Columbus, OH",
+    "desc": "SparkWorks Innovation — Wake up Startup March",
+    "url": "https://sparkworksinnovation.com/event/wake-up-startup-march-43/",
+    "host": "SparkWorks Innovation",
+    "_source": "scrape",
+    "_added": "2026-12-14"
   }
 ]
