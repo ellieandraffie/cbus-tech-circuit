@@ -1225,6 +1225,18 @@
     "_added": "2026-11-23"
   },
   {
+    "date": "2027-01-20",
+    "title": "freeCodeCamp Columbus:  2027 planning",
+    "type": "round",
+    "time": "6:00 PM",
+    "loc": "COhatch Polaris, Columbus",
+    "desc": "Why should you attend our live meetings? You decide! freeCodeCamp Columbus is a member-driven organization. Members decide how the meetups go, and what we do. Meet with fellow Free Code Campers as we discuss what makes our meetings valuable to you, and what helps you realize your",
+    "url": "https://www.meetup.com/techlifecolumbus/events/317890538/",
+    "host": "TechLife Columbus",
+    "_source": "scrape",
+    "_added": "2026-12-21"
+  },
+  {
     "date": "2027-01-21",
     "title": "NFT AI ART Columbus",
     "type": "net",
@@ -1259,6 +1271,19 @@
     "host": "SparkWorks Innovation",
     "_source": "scrape",
     "_added": "2026-11-23"
+  },
+  {
+    "date": "2027-02-01",
+    "title": "AI Tinkerers Columbus: Release v0.14.0 — February 1 at Improving",
+    "type": "work",
+    "time": "See event page",
+    "loc": "Improving Columbus",
+    "desc": "Join AI Tinkerers Columbus on Monday, Feb 1, 2027, 5:30–8:00 PM ET at Improving for live, hands-on demos, peer debugging, and builder-to-builder connections (capacity 150; registration open). Curated demo slots (5 min + 4 min Q&A) are available—apply via the speaking link.",
+    "url": "https://columbus.aitinkerers.org/p/ai-tinkerers-columbus-release-v0-14-0-february-1-at-improving-3",
+    "free": true,
+    "host": "AI Tinkerers Columbus",
+    "_source": "scrape",
+    "_added": "2026-12-21"
   },
   {
     "date": "2027-02-10",
